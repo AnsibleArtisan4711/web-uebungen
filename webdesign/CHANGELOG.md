@@ -6,6 +6,7 @@ Alle nennenswerten Änderungen am Kurs-Repository. Format nach [Keep a Changelog
 
 ### Hinzugefügt
 
+- Je Modul `schritt-fuer-schritt.md` (21 Anleitungen für die Etappe im Portfolio), dazu `werkzeuge-einrichten.md`, `befehle-nicht-bestaetigt.md` und `lehrplan-korrekturen.md`
 - Kapitel des Skripts als Markdown: `skript.md` in jedem der 21 Modulordner, `docs/skript-einleitung.md` und `docs/skript-quellenverzeichnis.md` (aus der LaTeX-Quelle umgewandelt, 107 Codebeispiele zeichengleich geprüft)
 - Beispiel `beispiele/kontakt-php/` (Kontaktformular mit PHP, ohne Datenbank) mit Tests; der Build schließt `beispiele/` aus und der Build-Test prüft jetzt auch `e2e/`, `CONTRIBUTING.md` und `playwright.config.js`
 - Lizenzen: MIT für den Code (`LICENSE`), CC BY 4.0 für die Texte (`LICENSE-DOCS.md`); Abschnitt „Lizenz“ in der README

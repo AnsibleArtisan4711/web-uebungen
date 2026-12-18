@@ -22,6 +22,10 @@ Das zugehörige Kapitel des Skripts: [skript.md](skript.md) (aus LaTeX umgewande
 
 Die Nummern der Übungen zählen nur die Inhalts-Unterkapitel (der Lehrplan-Abschnitt 1.1 „Überblick“ hat keine Übung).
 
+## Schritt für Schritt
+
+Eine Anleitung für die Etappe dieses Moduls steht in [schritt-fuer-schritt.md](schritt-fuer-schritt.md).
+
 ## Fertiger Stand
 
 [`../portfolio/modul-01/`](../portfolio/modul-01/): Seite, Stylesheet, Avatar und Dokumentation als Beispiel.

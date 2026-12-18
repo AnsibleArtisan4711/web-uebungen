@@ -44,6 +44,8 @@ Selbstlernkurs mit **einem durchgehenden Projekt**: Du baust Schritt für Schrit
 
 ## Hinweise
 
+- Je Modul eine Anleitung `schritt-fuer-schritt.md`; benötigte Werkzeuge in [werkzeuge-einrichten.md](werkzeuge-einrichten.md), nicht Bestätigtes in [befehle-nicht-bestaetigt.md](befehle-nicht-bestaetigt.md)
+
 - Alle Inhalte der Beispielseite sind Platzhalter. Persönliche Daten gehören nur in die lokale Kopie.
 - Das Avatarbild ist eine gezeichnete Grafik, kein Foto.
 
