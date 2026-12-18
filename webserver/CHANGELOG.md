@@ -6,6 +6,7 @@ Alle nennenswerten Änderungen an diesem Repository. Format nach [Keep a Changel
 
 ### Hinzugefügt
 
+- Übung mit Schritt-für-Schritt-Anleitung (`uebung.md`) in allen 14 Modulen, `werkzeuge-einrichten.md`, `befehle-nicht-bestaetigt.md`, `lehrplan-korrekturen.md` (18.12.2026; Befehle im Container mit eigenen Apache- und Nginx-Instanzen ausgeführt, systemd, Docker, `yamllint`, `ab`-Lasttests und Produktivschritte nicht ausgeführt)
 - Skript als Markdown: `skript.md` und `README.md` in jedem der 14 Modulordner, `docs/skript-einleitung.md` und `docs/skript-quellenverzeichnis.md` (aus der LaTeX-Quelle umgewandelt, 448 Codebeispiele zeichengleich geprüft, 5.685 Inline-Codes vollständig übernommen)
 - Lizenzen: MIT für Code (`LICENSE`), CC BY 4.0 für Texte (`LICENSE-DOCS.md`)
 
